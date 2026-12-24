@@ -9,7 +9,6 @@ Wang, Xueliang, Honge Ren, and Achuan Wang.
 import torch
 
 
-@torch.jit.script
 def smish(input):
     """
     Applies the mish function element-wise:
